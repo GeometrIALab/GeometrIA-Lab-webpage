@@ -474,6 +474,14 @@ svg .s3 { stop-color: var(--sig-3); }
 .post-body a { overflow-wrap: anywhere; }
 .post-body blockquote { margin: 1.4em 0; padding: .2em 0 .2em 1.1em; border-left: 3px solid var(--sig-2); color: var(--ink); }
 .post-body img { max-width: 100%; height: auto; border-radius: var(--radius-sm); }
+.post-body figure { margin: 1.8em 0; }
+.post-body figure img { display: block; width: 100%; border: 1px solid var(--line); background: #fff; }
+.post-body figcaption { margin-top: .7em; font-size: .88rem; line-height: 1.55; color: var(--ink-3); }
+.post-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+.post-body .post-gallery figure { margin: 0; }
+.post-gallery .wide { grid-column: 1 / -1; }
+.post-body .post-gallery figcaption { margin-top: .45em; font: 500 .76rem/1.4 var(--font-mono); letter-spacing: .04em; }
+@media (max-width: 520px) { .post-gallery { grid-template-columns: 1fr; } }
 .post-body code { font-family: var(--font-mono); font-size: .88em; padding: .12em .36em; border-radius: 6px; background: var(--mist); }
 .post-body hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
 .post-body blockquote p:last-child, .post-body .post-note:last-child { margin-bottom: 0; }
