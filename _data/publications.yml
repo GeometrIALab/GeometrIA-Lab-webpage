@@ -3,6 +3,81 @@
 # featured: true → aparece na página inicial (use 3).
 # kind: article | preprint | proceedings | talk
 
+- id: eells
+  title: "Numerical verification for harmonic maps: Counterexamples to Eells’ conjecture"
+  authors: "E. Hirst, D. Platt, H. N. Sá Earp, J. Stein"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2611.17697"
+  arxiv: "2611.17697"
+  code: "https://github.com/edhirst/eells_counterexamples"
+  modes: [approximate, assist]
+  note:
+    pt: "Aproximações espectrais e um argumento de ponto fixo verificado por computador produzem aplicações harmônicas de S³ em S² com invariantes de Hopf 2 a 6, que refutam as conjecturas de Eells e de Ding."
+    en: "Spectral approximations and a computer-verified fixed-point argument produce harmonic maps from S³ to S² with Hopf invariants 2 to 6, disproving the conjectures of Eells and Ding."
+
+- id: terao-17
+  title: "Foliations, free cores, and Terao’s conjecture for seventeen lines"
+  authors: "F. Monteiro, H. N. Sá Earp, T. S. R. Silva"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2611.14689"
+  arxiv: "2611.14689"
+  code: "https://github.com/TomasSilva/TC17"
+  modes: [search]
+  note:
+    pt: "Prova a conjectura de Terao para arranjos de até dezessete retas no plano projetivo complexo. Um argumento exato de cobertura reduz o problema a 3.829.691 reticulados, e o cálculo dos seus espaços de realização encontra só dezesseis com realização não livre, todos rígidos e sem realização livre."
+    en: "Proves Terao’s conjecture for arrangements of up to seventeen lines in the complex projective plane. An exact covering argument reduces the problem to 3,829,691 lattices, and computing their realisation spaces finds only sixteen with a non-free realisation, all rigid and with no free realisation."
+
+- id: taylor-h
+  title: "Taylor formulas for H-structures"
+  authors: "L. Delboni, H. N. Sá Earp"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2611.10968"
+  arxiv: "2611.10968"
+  modes: []
+  note:
+    pt: "Uma fórmula de Taylor de segunda ordem para H-estruturas riemannianas, que recupera as expansões conhecidas nos casos G<sub>2</sub> e Spin(7)."
+    en: "A second-order Taylor formula for Riemannian H-structures, which recovers the known expansions in the G<sub>2</sub> and Spin(7) cases."
+
+- id: almost-complex
+  title: "Learning almost complex and complex structures"
+  authors: "E. Hirst, T. Schettini Gherardini, T. S. R. Silva, J. Stein"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2611.03872"
+  arxiv: "2611.03872"
+  modes: [approximate]
+  note:
+    pt: "Polinômios e redes neurais buscam estruturas quase complexas e complexas em esferas e produtos de esferas até a dimensão real 6. Estruturas complexas são aprendidas em S²×S², S³×S¹, S³×S³ e S⁵×S¹, com norma do tensor de Nijenhuis abaixo de 10⁻⁹."
+    en: "Polynomial features and neural networks search for almost complex and complex structures on spheres and products of spheres up to real dimension six. Complex structures are learned on S²×S², S³×S¹, S³×S³ and S⁵×S¹, with Nijenhuis norm below 10⁻⁹."
+
+- id: a51
+  title: "A sporadic simplicial arrangement of 51 lines"
+  authors: "T. S. R. Silva"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2610.28874"
+  arxiv: "2610.28874"
+  code: "https://github.com/TomasSilva/A51-simplicial-arrangement"
+  modes: [assist]
+  note:
+    pt: "Um arranjo simplicial esporádico de 51 retas no plano projetivo real, obtido do arranjo icosaédrico acrescentando 30 retas, refuta a cota de 37 retas conjecturada por Cuntz e Mücksch. A verificação é feita em aritmética exata."
+    en: "A sporadic simplicial arrangement of 51 lines in the real projective plane, obtained from the icosahedral arrangement by adding 30 lines, disproves the 37-line bound conjectured by Cuntz and Mücksch. The verification is done in exact arithmetic."
+
+- id: danger-tutorials
+  title: "Data, numbers, and geometry: Three tutorials on numerical methods, machine learning, and evaluation"
+  authors: "J. N. Howard, Y. Qi, T. S. R. Silva"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2610.07220"
+  arxiv: "2610.07220"
+  modes: [approximate]
+  note:
+    pt: "Três tutoriais do workshop DANGER, realizado em Banff em abril de 2026, sobre cálculo exterior, desenho de redes neurais e avaliação de modelos de aprendizado de máquina."
+    en: "Three tutorials from the DANGER workshop, held in Banff in April 2026, on exterior calculus, neural network design and the evaluation of machine-learning models."
+
 - id: fisher-pruning
   title: "Optimal pruning for neural architectures using Fisher information distances"
   authors: "D. S. Berman, Y.-Y. Fu, E. Hirst, T. C. Obirai"
@@ -14,6 +89,18 @@
   note:
     pt: "A distância geodésica da métrica de informação de Fisher no espaço de modelos organiza uma hierarquia de métodos de poda de redes neurais."
     en: "Geodesic distance in the Fisher-information metric on model space organises a hierarchy of pruning schemes for neural networks."
+
+- id: string-algebroids
+  title: "Ricci-flat string algebroids"
+  authors: "A. A. da Silva, H. N. Sá Earp, B. S. Vieira"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2608.22455"
+  arxiv: "2608.22455"
+  modes: []
+  note:
+    pt: "4-formas definem um <em>string algebroid</em> com métricas generalizadas Ricci-planas para estruturas quase hermitianas, G<sub>2</sub>, Spin(7) e outras relacionadas."
+    en: "4-forms define a string algebroid with generalised Ricci-flat metrics for almost Hermitian, G<sub>2</sub>, Spin(7) and related structures."
 
 - id: ai-tools-talk
   title: "Digital tools and AI for contemporary mathematical productivity"
@@ -64,6 +151,18 @@
     pt: "Uma introdução às PINNs para geometria diferencial, mostrando como funcionais geométricos se tornam funções de perda."
     en: "An introduction to PINNs for differential geometry, showing how geometric functionals become loss functions."
 
+- id: z-stable
+  title: "Asymptotically Z-stable bundles over projective surfaces"
+  authors: "L. Lara, H. N. Sá Earp"
+  year: 2026
+  kind: preprint
+  venue: "arXiv:2604.20264"
+  arxiv: "2604.20264"
+  modes: []
+  note:
+    pt: "Constrói fibrados de posto 3 estritamente assintoticamente Z-estáveis como extensões de um fibrado de linha por um fibrado estável de posto 2, com exemplos em ℙ², ℙ¹ × ℙ¹ e na explosão de ℙ² em um ponto."
+    en: "Constructs rank-3 strictly asymptotically Z-stable bundles as extensions of a line bundle by a stable rank-2 bundle, with examples on ℙ², ℙ¹ × ℙ¹ and the blow-up of ℙ² at a point."
+
 - id: willmore
   title: "Minimising Willmore energy via neural flow"
   authors: "E. Hirst, H. N. Sá Earp, T. S. R. Silva"
@@ -89,6 +188,20 @@
   note:
     pt: "Um funcional que se anula exatamente nos arranjos livres guia a busca, e cada exemplo é certificado em aritmética exata. Ao todo, foram encontrados 6.146 representantes até n = 28."
     en: "A functional that vanishes exactly on free arrangements guides the search, and every example is certified in exact arithmetic. In total, 6,146 representatives were found up to n = 28."
+
+- id: exterior-derivative
+  title: "The exterior derivative and the mean value equality in ℝⁿ"
+  authors: "D. Fadel, H. N. Sá Earp, T. S. R. Silva"
+  year: 2026
+  kind: article
+  venue: "São Paulo Journal of Mathematical Sciences"
+  arxiv: "2510.00999"
+  doi: "10.1007/s40863-026-00557-z"
+  code: "https://github.com/TomasSilva/NumericalExteriorDerivative"
+  modes: []
+  note:
+    pt: "A derivada exterior, lida como um fluxo infinitesimal, leva a um teorema do valor médio para k-formas e a um algoritmo de diferenciação exterior em ℝⁿ que usa a forma apenas como caixa-preta, sem malha nem expressão simbólica."
+    en: "Reading the exterior derivative as an infinitesimal flux gives a mean value theorem for k-forms and an algorithm for exterior differentiation in ℝⁿ that uses the form only as a black box, with no mesh and no symbolic expression."
 
 - id: g2-neural
   title: "Neural and numerical methods for G<sub>2</sub>-structures on contact Calabi–Yau 7-manifolds"

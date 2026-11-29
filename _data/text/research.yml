@@ -27,6 +27,24 @@ code:
   title: { pt: "Aberto por padrão", en: "Open by default" }
   # Repositórios citados nos artigos (mais recentes primeiro).
   items:
+    - name: "eells_counterexamples"
+      url: "https://github.com/edhirst/eells_counterexamples"
+      arxiv: "2611.17697"
+      text:
+        pt: "Aproximações numéricas e certificados da prova assistida por computador dos contraexemplos à conjectura de Eells."
+        en: "Numerical approximations and the certificates of the computer-assisted proof of the counterexamples to Eells’ conjecture."
+    - name: "TC17"
+      url: "https://github.com/TomasSilva/TC17"
+      arxiv: "2611.14689"
+      text:
+        pt: "Enumeração e verificação exata dos reticulados usados na prova da conjectura de Terao para dezessete retas."
+        en: "Enumeration and exact verification of the lattices used in the proof of Terao’s conjecture for seventeen lines."
+    - name: "A51-simplicial-arrangement"
+      url: "https://github.com/TomasSilva/A51-simplicial-arrangement"
+      arxiv: "2610.28874"
+      text:
+        pt: "Verificador em aritmética exata, só com a biblioteca padrão do Python, do arranjo simplicial de 51 retas."
+        en: "An exact-arithmetic verifier, using only the Python standard library, for the simplicial arrangement of 51 lines."
     - name: "WillmorePINN"
       url: "https://github.com/edhirst/WillmorePINN"
       arxiv: "2604.04321"
