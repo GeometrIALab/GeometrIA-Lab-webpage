@@ -28,6 +28,10 @@ cbg:
     - { pt: "Educação, Difusão e Inovação", en: "Education, Outreach and Innovation" }
   link: { pt: "Conheça o CBG", en: "About CBG" }
 
+partners:
+  title: { pt: "Laboratórios parceiros", en: "Partner labs" }
+  link: { pt: "Visitar o site", en: "Visit the website" }
+
 what:
   kicker: { pt: "O que fazemos", en: "What we do" }
   title: { pt: "Pesquisa, ponte e comunidade", en: "Research, bridge and community" }

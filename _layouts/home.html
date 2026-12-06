@@ -48,6 +48,29 @@ layout: default
       <a class="link-arrow" href="{% if L == 'en' %}{{ site.links.cbg_en }}{% else %}{{ site.links.cbg }}{% endif %}">{{ T.cbg.link[L] }}{% include icon.html name="external" %}</a>
     </div>
   </div>
+  {%- if site.data.partners and site.data.partners.size > 0 %}
+  <div class="container">
+   <div class="partners">
+    <h3 id="partners-title" class="kicker partners-title">{{ T.partners.title[L] }}</h3>
+    <ul class="partner-list" aria-labelledby="partners-title">
+      {%- for p in site.data.partners %}
+      <li>
+        <a class="card partner" href="{{ p.url }}">
+          <span class="partner-head">
+            {%- if p.logo %}<img class="partner-logo" src="{{ p.logo | relative_url }}" alt="" loading="lazy">{% endif %}
+            <span class="partner-name">{{ p.name }}</span>
+            {%- if p.host %}<span class="partner-host mono">{{ p.host }}</span>{% endif %}
+          </span>
+          <span class="partner-full"{% if p.full_lang and p.full_lang != L %} lang="{{ p.full_lang }}"{% endif %}>{{ p.full }}</span>
+          <span class="partner-text">{{ p.text[L] }}</span>
+          <span class="link-arrow">{{ T.partners.link[L] }}{% include icon.html name="external" %}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+   </div>
+  </div>
+  {%- endif %}
 </section>
 
 <section class="section tint" aria-labelledby="what-title">

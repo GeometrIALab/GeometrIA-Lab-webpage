@@ -986,6 +986,20 @@ altcha-widget .altcha-checkbox svg { pointer-events: none; }
 .link-arrow .icon-external { width: 16px; height: 16px; }
 @media (max-width: 860px) { .cbg-grid { grid-template-columns: 1fr; } .cbg-card { max-width: 520px; } }
 
+/* Laboratórios parceiros (início, dentro do bloco do CBG; lista em _data/partners.yml) */
+.partners { margin-top: clamp(40px, 5vw, 64px); padding-top: clamp(28px, 3.5vw, 40px); border-top: 1px solid var(--line); }
+.partner-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.partner { display: flex; flex-direction: column; gap: 8px; height: 100%; text-decoration: none; color: inherit; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.partner:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--line-strong); }
+.partner-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.partner-logo { height: 40px; width: auto; max-width: 140px; object-fit: contain; }
+.partner-name { font: 700 1.4rem/1.1 var(--font-display); letter-spacing: -0.02em; color: var(--ink); }
+.partner-host { margin-left: auto; font-size: .72rem; letter-spacing: .06em; color: var(--ink-3); padding: .45em .75em; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); }
+.partner-full { color: var(--ink); font-weight: 600; }
+.partner-text { color: var(--ink-2); font-size: .95rem; line-height: 1.55; }
+.partner .link-arrow { margin-top: auto; padding-top: 6px; color: var(--link); }
+.partner:hover .link-arrow .icon { transform: translateX(3px); }
+
 .footer-cbg { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 10px; margin: 6px 0 18px; text-decoration: none; }
 .footer-cbg span { font: 500 .72rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); }
 .footer-cbg img { height: 52px; width: auto; }

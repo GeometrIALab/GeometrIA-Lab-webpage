@@ -1,0 +1,14 @@
+# Laboratórios parceiros, mostrados na página inicial (abaixo do bloco do CBG), na ordem desta lista.
+# name: sigla ou nome curto. full: nome completo, no idioma original (full_lang diz qual é).
+# host: instituição. text: uma ou duas frases em PT e EN.
+# logo (opcional): coloque o arquivo em assets/img/partners/ e use logo: "/assets/img/partners/arquivo.png".
+
+- id: labra
+  name: "LabRa"
+  full: "Laboratório de Lógica e Racionalidade"
+  full_lang: pt
+  host: "CLE/UNICAMP"
+  url: "https://sites.google.com/dac.unicamp.br/labra/home"
+  text:
+    pt: "Ligado ao Centro de Lógica, Epistemologia e História da Ciência da Unicamp, usa ferramentas da filosofia, da lógica e da epistemologia para apoiar a tomada de decisão e para projetar, aprimorar e avaliar criticamente sistemas de inteligência artificial."
+    en: "Part of Unicamp’s Centre for Logic, Epistemology and the History of Science, it uses tools from philosophy, logic and epistemology to support decision-making and to design, improve and critically assess artificial intelligence systems."

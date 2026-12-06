@@ -206,6 +206,7 @@ Quase todo o conteúdo está em `_data/`, com português e inglês lado a lado
 |---|---|
 | `_data/publications.yml` | Artigos, preprints e palestras. `featured: true` põe o item na página inicial (use 3). |
 | `_data/people.yml` | Membros (ordem de exibição), bio, links e foto (`assets/img/people/`). |
+| `_data/partners.yml` | Laboratórios parceiros, mostrados na página inicial abaixo do bloco do CBG. |
 | `_data/news.yml` | Novidades da página inicial (junto com os posts do blog, do mais novo ao mais antigo). |
 | `_posts/pt/`, `_posts/en/` | Posts do blog (veja "Escrever um post", abaixo). Textos da página do blog em `_data/text/blog.yml`. |
 | `_data/modes.yml` | Os quatro modos (Aproximar, Prever, Buscar, Auxiliar) + Geometria para IA. |
@@ -261,6 +262,12 @@ Texto em Markdown. Use ## para os subtítulos, - para listas e [texto](https://.
   (`actions`, cada um com `label`, `url` e `lang`, e `actions_note` para uma linha abaixo deles).
 - Posts com data futura só aparecem quando o site é gerado nessa data ou depois.
 - Para publicar, siga "Atualizar o site": gere o plugin, envie no WordPress e faça commit e push.
+
+### Adicionar um laboratório parceiro
+
+Copie um bloco em `_data/partners.yml` (sigla, nome completo, instituição, endereço e uma ou duas frases
+em PT e EN). A lista aparece na página inicial, logo abaixo do bloco do CBG, na ordem do arquivo. Para
+usar o logotipo do laboratório, coloque o arquivo em `assets/img/partners/` e preencha `logo`.
 
 ### Adicionar uma pessoa
 
